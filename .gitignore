@@ -1,0 +1,44 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.*
+
+# Build
+dist/
+build/
+client/dist/
+server/dist/
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+
+# Banco de dados local e dados do CRM (nunca commitar dados de clientes)
+*.db
+*.db-shm
+*.db-wal
+app.db*
+server/data/
+*.sqlite
+*.sqlite3
+
+# Ambiente e segredos (nunca commitar)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.log
+npm-debug.log*
+
+# Sync records do Muse (metadados de outros repositórios)
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
